@@ -305,17 +305,21 @@ function App() {
             </a>
           </div>
           <div className="intro-photo">
-            <img
-              src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1100&q=85"
+              <img
+              src="shrawani.jpeg"
               alt="Premium hotel hospitality inspiration"
             />
-            <div className="photo-note">
+            {/* <img
+              src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1100&q=85"
+              alt="Premium hotel hospitality inspiration"
+            /> */}
+            {/* <div className="photo-note">
               <Sparkles size={18} />
               <span>
                 <b>40,000 SQFT</b>
                 <small>Advertised property area</small>
               </span>
-            </div>
+            </div> */}
           </div>
         </section>
 
