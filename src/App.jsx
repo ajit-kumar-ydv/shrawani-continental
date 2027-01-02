@@ -410,9 +410,9 @@ function App() {
         <section className="facts">
           <div className="facts-inner">
             <div>
-              <span className="fact-number">04</span>
+              <span className="fact-number">07</span>
               <b>Floors</b>
-              <small>Four functioning floors</small>
+              <small>Seven functioning floors</small>
             </div>
             <div>
               <span className="fact-number">40k</span>
